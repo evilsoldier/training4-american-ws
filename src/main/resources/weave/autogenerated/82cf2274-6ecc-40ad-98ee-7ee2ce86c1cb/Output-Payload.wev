@@ -1,0 +1,18 @@
+%dw 2.0
+
+type auto_82cf2274_6ecc_40ad_98ee_7ee2ce86c1cb_Output_Payload = {
+  plane?: {
+    "type": String, 
+    totalSeats: Number, 
+    _?: Any
+  }, 
+  code: String, 
+  price: Number, 
+  origin: String, 
+  destination: String, 
+  ID?: Number, 
+  departureDate: String, 
+  emptySeats: Number, 
+  _?: Any
+}
+
